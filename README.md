@@ -1,0 +1,2 @@
+# Terminal-AI-agent
+It's a terminal AI that uses python-llama-cpp as a way to run local AI models and run commands on top of them and it has specific commands to do specific tasks like scheduled command execution, Reminder: this project isn't over yet, but anyone who wants can edit it in any specific way
